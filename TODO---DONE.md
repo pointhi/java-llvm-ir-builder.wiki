@@ -10,3 +10,4 @@
 ## TODO
 
 * test floating point behaviour of Nan (comparison, arithmetic, conversation)
+  * https://stackoverflow.com/questions/1565164/what-is-the-rationale-for-all-comparisons-returning-false-for-ieee754-nan-values
