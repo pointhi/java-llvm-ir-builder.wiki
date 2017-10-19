@@ -1,0 +1,12 @@
+## DONE
+
+* add missing x86_fp80 functions
+* add missing arithmetic builtins
+* Variable Arguments handling
+* Vector arithmetic
+* Casts between variable integers or vector types
+* add parameterattributes support
+
+## TODO
+
+* test floating point behaviour of Nan (comparison, arithmetic, conversation)
