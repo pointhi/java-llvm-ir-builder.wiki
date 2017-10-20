@@ -16,3 +16,4 @@
   * https://stackoverflow.com/questions/8627331/what-does-ordered-unordered-comparison-mean
   * https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/
   * https://en.wikipedia.org/wiki/Extended_precision
+  * https://docs.oracle.com/cd/E19957-01/806-3568/ncg_math.html
