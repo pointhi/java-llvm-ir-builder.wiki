@@ -15,3 +15,4 @@
   * http://www.cs.yale.edu/homes/aspnes/pinewiki/C(2f)FloatingPoint.html
   * https://stackoverflow.com/questions/8627331/what-does-ordered-unordered-comparison-mean
   * https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/
+  * https://en.wikipedia.org/wiki/Extended_precision
