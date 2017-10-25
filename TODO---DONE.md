@@ -19,3 +19,4 @@
   * https://docs.oracle.com/cd/E19957-01/806-3568/ncg_math.html
 * inline assembly (test arithmetic builtins)
   * https://www.ibm.com/developerworks/aix/library/au-inline_assembly/index.html
+  * http://home.agh.edu.pl/~amrozek/x87.pdf
