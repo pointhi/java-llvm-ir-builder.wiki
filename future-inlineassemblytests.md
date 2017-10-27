@@ -2,6 +2,8 @@
 
 (not implemented yet in sulong)
 
+Snippet from: https://stackoverflow.com/a/6514740/2967999
+
 ```c
 #include <stdio.h>
 
